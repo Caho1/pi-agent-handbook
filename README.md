@@ -1,5 +1,7 @@
 # 《Pi Agent 开发指导手册》（合订优化版）
 
+![Pi Agent 开发指导手册 Banner](images/cover-banner.png)
+
 > 基于 `@earendil-works/pi-coding-agent` v0.84.1 与 `@earendil-works/pi-agent-core` v0.84.1
 > 覆盖：CLI 使用 → 定制扩展 → 程序化集成 → 用 pi-agent-core 构建你自己的 Agent
 > 面向：初次接触 Pi-mono 生态的开发者，以及需要把本手册喂给 Agent 作为工作上下文的团队
