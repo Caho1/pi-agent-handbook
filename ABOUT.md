@@ -62,6 +62,7 @@ Agent 开发工程师，兼口播内容创作者与公众号运营者。
 
 ## 联系方式
 
+- 个人网站 [企鹅AI指南](https://qieai.net/about)
 - GitHub: [@Caho1](https://github.com/Caho1)
 - 公众号: **企鹅AI指南**
 - 邮件: （按需补充）
